@@ -1,0 +1,4 @@
+<!DOCTYPE connections>
+<qgsWFSConnections version="1.1">
+    <wfs maxnumfeatures="" invertAxisOrientation="false" pagesize="" username="" version="auto" ignoreAxisOrientation="false" name="freshwater atlas" url="https://openmaps.gov.bc.ca/geo/pub/wfs" pagingenabled="true" password=""/>
+</qgsWFSConnections>
