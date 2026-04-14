@@ -1,0 +1,10 @@
+[project]
+name = "kml-to-gpkg"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fiona>=1.10.1",
+    "geopandas>=1.0.1",
+]
